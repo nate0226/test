@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | 服务条款 - 如意楼 Ruyi Lou</title>
+    <meta name="description" content="如意楼服务条款 - 预约、用餐及在线订购的相关条款">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Terms Page Styles - Same as Privacy Page */
+        .legal-page {
+            min-height: 100vh;
+            padding: 120px 20px 60px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        }
+        
+        .legal-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.95);
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        .legal-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        
+        .legal-header h1 {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 2.5rem;
+            color: #1a1a2e;
+            margin-bottom: 10px;
+        }
+        
+        .legal-header .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+        }
+        
+        .lang-toggle-legal {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .lang-toggle-legal button {
+            padding: 10px 25px;
+            margin: 0 5px;
+            border: 2px solid #c9a55c;
+            background: transparent;
+            color: #c9a55c;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .lang-toggle-legal button.active {
+            background: #c9a55c;
+            color: #fff;
+        }
+        
+        .legal-content {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #333;
+        }
+        
+        .legal-content [lang="en"] { display: none; }
+        .legal-content [lang="zh"] { display: block; }
+        .legal-content.en [lang="en"] { display: block; }
+        .legal-content.en [lang="zh"] { display: none; }
+        
+        .legal-content h2 {
+            font-family: 'Noto Serif SC', serif;
+            color: #1a1a2e;
+            font-size: 1.5rem;
+            margin: 35px 0 15px;
+            padding-top: 20px;
+        }
+        
+        .legal-content h3 {
+            color: #c9a55c;
+            font-size: 1.2rem;
+            margin: 20px 0 10px;
+        }
+        
+        .legal-content p, .legal-content li {
+            margin-bottom: 12px;
+        }
+        
+        .legal-content ul {
+            padding-left: 25px;
+        }
+        
+        .last-updated {
+            text-align: center;
+            color: #888;
+            font-size: 0.9rem;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .back-link {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .back-link a {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #c9a55c, #a8853f);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+        
+        .back-link a:hover {
+            transform: translateY(-2px);
+        }
+        
+        @media (max-width: 768px) {
+            .legal-container {
+                padding: 30px 20px;
+            }
+            .legal-header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">🏮</span>
+                <span class="logo-text">如意楼</span>
+            </a>
+        </div>
+    </nav>
+
+    <section class="legal-page">
+        <div class="legal-container">
+            <div class="legal-header">
+                <h1>服务条款</h1>
+                <p class="subtitle">Terms of Service</p>
+            </div>
+            
+            <div class="lang-toggle-legal">
+                <button class="active" onclick="switchLang('zh')">中文</button>
+                <button onclick="switchLang('en')">English</button>
+            </div>
+            
+            <div class="legal-content" id="legalContent">
+                <!-- Chinese Version -->
+                <div lang="zh">
+                    <p class="last-updated">最后更新日期：2026年4月7日</p>
+                    
+                    <p>欢迎来到如意楼。请在使用我们的网站和/或服务之前仔细阅读这些服务条款。通过访问或使用我们的网站，您同意受这些条款的约束。</p>
+                    
+                    <h2>1. 服务说明</h2>
+                    <p>如意楼为顾客提供以下服务：</p>
+                    <ul>
+                        <li>餐厅用餐服务</li>
+                        <li>在线餐桌预约</li>
+                        <li>在线点餐及外送服务（如适用）</li>
+                        <li>特别活动及私人包间预订</li>
+                    </ul>
+                    
+                    <h2>2. 预约条款</h2>
+                    <h3>2.1 预约确认</h3>
+                    <p>您的预约将在我们通过电话或电子邮件确认后生效。我们保留因特殊情况而拒绝预约的权利。</p>
+                    
+                    <h3>2.2 预约人数变更</h3>
+                    <p>如需更改预约人数，请至少提前2小时通知我们。</p>
+                    
+                    <h3>2.3 取消政策</h3>
+                    <ul>
+                        <li><strong>取消预约：</strong>请至少提前24小时取消，否则我们可能会收取 £10-20 的取消费用。</li>
+                        <li><strong>迟到：</strong>如果迟到超过30分钟且未提前通知，我们可能会取消您的预约或将您的座位释放给其他顾客。</li>
+                        <li><strong>10人以上的团体预约：</strong>需支付定金，具体金额另行通知。</li>
+                    </ul>
+                    
+                    <h2>3. 菜品与价格</h2>
+                    <h3>3.1 价格</h3>
+                    <p>网站上显示的所有价格以英镑（£）为单位，并包含增值税（VAT）。我们保留随时调整价格的权利，变更将在网站上公布后生效。</p>
+                    
+                    <h3>3.2 菜品供应</h3>
+                    <p>由于食材的季节性和供应情况，部分菜品可能会有供应限制。我们将尽可能为您提供替代选择，如有不便，敬请谅解。</p>
+                    
+                    <h3>3.3 图片展示</h3>
+                    <p>网站上的菜品图片仅供参考。实际菜品可能因食材采购和厨师呈现方式而有所差异。</p>
+                    
+                    <h2>4. 过敏信息与特殊饮食要求</h2>
+                    <h3>4.1 过敏原声明</h3>
+                    <p>我们的许多菜品含有以下过敏原：大蒜、大豆、麸质、料酒和麻油。如您对任何食物过敏或有不耐受情况，请在点餐前告知我们的服务员。</p>
+                    
+                    <h3>4.2 特殊要求</h3>
+                    <p>我们会尽力满足您的特殊饮食要求（如素食、清真等），但无法保证完全无交叉污染。请在预约或点餐时告知您的特殊需求。</p>
+                    
+                    <h2>5. 在线点餐</h2>
+                    <h3>5.1 订单确认</h3>
+                    <p>您的订单在我们确认收到付款后生效。我们将通过电子邮件发送订单确认。</p>
+                    
+                    <h3>5.2 送餐时间</h3>
+                    <p>实际送餐时间可能因订单量、交通状况和恶劣天气而有所延迟。我们将尽快为您送达，感谢您的耐心等待。</p>
+                    
+                    <h3>5.3 送餐范围</h3>
+                    <p>我们的送餐服务覆盖特定区域。超出送餐范围的订单可能需要到店自取或支付额外费用。</p>
+                    
+                    <h2>6. 支付条款</h2>
+                    <p>我们接受以下支付方式：</p>
+                    <ul>
+                        <li>现金（仅限店内）</li>
+                        <li>信用卡/借记卡（Visa, Mastercard, American Express）</li>
+                        <li>Apple Pay / Google Pay</li>
+                    </ul>
+                    <p>所有在线交易均通过安全的支付网关处理。</p>
+                    
+                    <h2>7. 知识产权</h2>
+                    <p>网站上的所有内容（包括但不限于文字、图片、标志、设计和代码）均为如意楼或其许可方的财产，受知识产权法保护。未经授权，您不得复制、修改、分发或使用我们的内容。</p>
+                    
+                    <h2>8. 责任限制</h2>
+                    <p>在法律允许的最大范围内，如意楼不对以下情况承担责任：</p>
+                    <ul>
+                        <li>因不可抗力（包括自然灾害、疫情、罢工等）导致的服务中断</li>
+                        <li>因第三方行为导致的损失</li>
+                        <li>间接损失或后果性损失</li>
+                    </ul>
+                    
+                    <h2>9. 用户行为</h2>
+                    <p>使用我们的服务时，您同意：</p>
+                    <ul>
+                        <li>提供真实、准确的个人信息</li>
+                        <li>不进行任何欺诈行为</li>
+                        <li>尊重我们的员工和其他顾客</li>
+                        <li>遵守我们的着装要求（如有）</li>
+                        <li>不携带任何违禁物品进入餐厅</li>
+                    </ul>
+                    
+                    <h2>10. 纠纷解决</h2>
+                    <p>如您对我们的服务有任何投诉，请首先联系我们寻求解决：</p>
+                    <ul>
+                        <li><strong>电话：</strong>+44 20 7123 4567</li>
+                        <li><strong>电子邮件：</strong>info@ruyilou.co.uk</li>
+                    </ul>
+                    <p>如无法通过协商解决，您有权向英国消费者保护机构寻求帮助。</p>
+                    
+                    <h2>11. 条款变更</h2>
+                    <p>我们保留随时修改这些服务条款的权利。变更将在网站上公布后生效。继续使用我们的服务即表示您接受修改后的条款。</p>
+                    
+                    <h2>12. 适用法律</h2>
+                    <p>这些服务条款受英国法律管辖，并按英国法律解释。因服务条款引起的任何争议将由英国法院管辖。</p>
+                    
+                    <h2>13. 联系我们</h2>
+                    <p>如对这些条款有任何疑问，请联系我们：</p>
+                    <ul>
+                        <li><strong>如意楼 Ruyi Lou</strong></li>
+                        <li><strong>地址：</strong>42 Chinatown, London, W1D 4QL</li>
+                        <li><strong>电话：</strong>+44 20 7123 4567</li>
+                        <li><strong>电子邮件：</strong>info@ruyilou.co.uk</li>
+                    </ul>
+                </div>
+                
+                <!-- English Version -->
+                <div lang="en">
+                    <p class="last-updated">Last Updated: 7 April 2026</p>
+                    
+                    <p>Welcome to Ruyi Lou. Please read these Terms of Service carefully before using our website and/or services. By accessing or using our website, you agree to be bound by these terms.</p>
+                    
+                    <h2>1. Description of Services</h2>
+                    <p>Ruyi Lou provides the following services to customers:</p>
+                    <ul>
+                        <li>Dine-in restaurant services</li>
+                        <li>Online table reservations</li>
+                        <li>Online ordering and delivery services (if applicable)</li>
+                        <li>Special events and private room bookings</li>
+                    </ul>
+                    
+                    <h2>2. Reservation Terms</h2>
+                    <h3>2.1 Reservation Confirmation</h3>
+                    <p>Your reservation is confirmed upon our confirmation via phone or email. We reserve the right to refuse reservations due to special circumstances.</p>
+                    
+                    <h3>2.2 Changes to Party Size</h3>
+                    <p>If you need to change the number of guests, please notify us at least 2 hours in advance.</p>
+                    
+                    <h3>2.3 Cancellation Policy</h3>
+                    <ul>
+                        <li><strong>Cancellation:</strong> Please cancel at least 24 hours in advance; otherwise, we may charge a cancellation fee of £10-20.</li>
+                        <li><strong>Lateness:</strong> If you are more than 30 minutes late without prior notice, we may cancel your reservation or release your table to other customers.</li>
+                        <li><strong>Groups of 10 or more:</strong> A deposit is required. The specific amount will be communicated upon booking.</li>
+                    </ul>
+                    
+                    <h2>3. Food and Pricing</h2>
+                    <h3>3.1 Prices</h3>
+                    <p>All prices shown on the website are in pounds Sterling (£) and include Value Added Tax (VAT). We reserve the right to adjust prices at any time; changes will take effect upon posting on the website.</p>
+                    
+                    <h3>3.2 Food Availability</h3>
+                    <p>Due to seasonal and supply considerations, some dishes may have availability restrictions. We will endeavour to provide suitable alternatives whenever possible.</p>
+                    
+                    <h3>3.3 Image Representation</h3>
+                    <p>Dish images on the website are for illustration purposes only. Actual dishes may vary due to ingredient sourcing and chef presentation.</p>
+                    
+                    <h2>4. Allergen Information & Dietary Requirements</h2>
+                    <h3>4.1 Allergen Declaration</h3>
+                    <p>Many of our dishes contain the following allergens: Garlic, Soya, Gluten, Cooking Wine, and Sesame Oil. If you have any food allergies or intolerances, please inform our staff before ordering.</p>
+                    
+                    <h3>4.2 Special Requirements</h3>
+                    <p>We will endeavour to accommodate special dietary requirements (such as vegetarian, halal, etc.) but cannot guarantee complete absence of cross-contamination. Please inform us of your special needs when making a reservation or ordering.</p>
+                    
+                    <h2>5. Online Ordering</h2>
+                    <h3>5.1 Order Confirmation</h3>
+                    <p>Your order is confirmed upon receipt of payment. We will send an order confirmation via email.</p>
+                    
+                    <h3>5.2 Delivery Times</h3>
+                    <p>Actual delivery times may vary due to order volume, traffic conditions, and adverse weather. We will deliver as quickly as possible and thank you for your patience.</p>
+                    
+                    <h3>5.3 Delivery Areas</h3>
+                    <p>Our delivery service covers specific areas. Orders outside the delivery zone may require collection or incur additional charges.</p>
+                    
+                    <h2>6. Payment Terms</h2>
+                    <p>We accept the following payment methods:</p>
+                    <ul>
+                        <li>Cash (in-store only)</li>
+                        <li>Credit/Debit cards (Visa, Mastercard, American Express)</li>
+                        <li>Apple Pay / Google Pay</li>
+                    </ul>
+                    <p>All online transactions are processed through secure payment gateways.</p>
+                    
+                    <h2>7. Intellectual Property</h2>
+                    <p>All content on this website (including but not limited to text, images, logos, designs, and code) is the property of Ruyi Lou or its licensors and is protected by intellectual property laws. You may not copy, modify, distribute, or use our content without authorisation.</p>
+                    
+                    <h2>8. Limitation of Liability</h2>
+                    <p>To the fullest extent permitted by law, Ruyi Lou shall not be liable for:</p>
+                    <ul>
+                        <li>Service interruptions caused by force majeure (including natural disasters, pandemics, strikes, etc.)</li>
+                        <li>Losses caused by third-party actions</li>
+                        <li>Indirect or consequential losses</li>
+                    </ul>
+                    
+                    <h2>9. User Conduct</h2>
+                    <p>When using our services, you agree to:</p>
+                    <ul>
+                        <li>Provide true, accurate personal information</li>
+                        <li>Not engage in any fraudulent activities</li>
+                        <li>Treat our staff and other customers with respect</li>
+                        <li>Comply with any dress code requirements</li>
+                        <li>Not bring any prohibited items into the restaurant</li>
+                    </ul>
+                    
+                    <h2>10. Dispute Resolution</h2>
+                    <p>If you have any complaints about our services, please contact us first to seek resolution:</p>
+                    <ul>
+                        <li><strong>Phone:</strong> +44 20 7123 4567</li>
+                        <li><strong>Email:</strong> info@ruyilou.co.uk</li>
+                    </ul>
+                    <p>If resolution cannot be reached through negotiation, you have the right to seek assistance from UK consumer protection agencies.</p>
+                    
+                    <h2>11. Changes to Terms</h2>
+                    <p>We reserve the right to modify these Terms of Service at any time. Changes will take effect upon posting on the website. Continued use of our services constitutes acceptance of the modified terms.</p>
+                    
+                    <h2>12. Governing Law</h2>
+                    <p>These Terms of Service are governed by and construed in accordance with the laws of England and Wales. Any disputes arising from these terms shall be subject to the jurisdiction of the courts of England and Wales.</p>
+                    
+                    <h2>13. Contact Us</h2>
+                    <p>If you have any questions about these terms, please contact us:</p>
+                    <ul>
+                        <li><strong>Ruyi Lou</strong></li>
+                        <li><strong>Address:</strong> 42 Chinatown, London, W1D 4QL</li>
+                        <li><strong>Phone:</strong> +44 20 7123 4567</li>
+                        <li><strong>Email:</strong> info@ruyilou.co.uk</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="back-link">
+                <a href="index.html">← 返回首页 / Back to Home</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function switchLang(lang) {
+            const buttons = document.querySelectorAll('.lang-toggle-legal button');
+            const content = document.getElementById('legalContent');
+            
+            buttons.forEach(btn => btn.classList.remove('active'));
+            
+            if (lang === 'en') {
+                buttons[1].classList.add('active');
+                content.classList.add('en');
+            } else {
+                buttons[0].classList.add('active');
+                content.classList.remove('en');
+            }
+        }
+    </script>
+</body>
+</html>
